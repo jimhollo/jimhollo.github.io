@@ -458,3 +458,21 @@ label.margin-toggle:not(.sidenote-number) {
         width: 100%;
     }
 }
+
+/* Fugue State override: on narrow screens, show sidenotes in the flow
+   instead of hiding them behind a tap-to-reveal toggle. The toggle
+   number is easy to miss, and hidden-by-default content is poor for
+   screen readers and keyboard users. */
+@media (max-width: 760px) {
+    .sidenote,
+    .marginnote {
+        display: block;
+        float: left;
+        left: 1rem;
+        clear: both;
+        width: 95%;
+        margin: 1rem 2.5%;
+        vertical-align: baseline;
+        position: relative;
+    }
+}
