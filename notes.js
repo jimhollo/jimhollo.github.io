@@ -20,7 +20,14 @@
         var heading = document.createElement("h2");
         heading.textContent = "Notes";
         endnotes.appendChild(heading);
-        article.appendChild(endnotes);
+        // Place Notes above the "back to Fugue State" link, not after it.
+        var backLink = article.querySelector('a[href="index.html"]');
+        var backSection = backLink ? backLink.closest("section") : null;
+        if (backSection) {
+          article.insertBefore(endnotes, backSection);
+        } else {
+          article.appendChild(endnotes);
+        }
       }
       notes.forEach(function (note, index) {
         if (note.parentNode === endnotes) return;
