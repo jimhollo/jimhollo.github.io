@@ -476,3 +476,22 @@ label.margin-toggle:not(.sidenote-number) {
         position: relative;
     }
 }
+
+/* Fugue State: endnotes section, created by notes.js on narrow screens
+   only. On wide screens the section is never created, and sidenotes
+   stay in the margin as Tufte intended. */
+#endnotes {
+    border-top: 1px solid #ccc;
+    margin-top: 2rem;
+    padding-top: 0.5rem;
+}
+
+@media (max-width: 760px) {
+    #endnotes .sidenote,
+    #endnotes .marginnote {
+        float: none;
+        left: 0;
+        width: 100%;
+        margin: 0.75rem 0;
+    }
+}

@@ -1,0 +1,52 @@
+// Fugue State: on narrow screens, collect sidenotes at the end of the
+// article as footnotes, instead of showing them in the flow.
+// On wide screens they stay exactly where Tufte CSS puts them, in the margin.
+// If JavaScript is off, the CSS fallback shows them in the flow on mobile.
+(function () {
+  var QUERY = "(max-width: 760px)";
+
+  function relocate() {
+    var mobile = window.matchMedia(QUERY).matches;
+    var article = document.querySelector("article");
+    if (!article) return;
+
+    var notes = Array.prototype.slice.call(article.querySelectorAll(".sidenote"));
+
+    if (mobile) {
+      var endnotes = document.getElementById("endnotes");
+      if (!endnotes) {
+        endnotes = document.createElement("section");
+        endnotes.id = "endnotes";
+        var heading = document.createElement("h2");
+        heading.textContent = "Notes";
+        endnotes.appendChild(heading);
+        article.appendChild(endnotes);
+      }
+      notes.forEach(function (note) {
+        if (note.parentNode === endnotes) return;
+        // Leave a marker so the note can be put back on desktop.
+        var marker = document.createElement("span");
+        marker.className = "sidenote-anchor";
+        marker.setAttribute("data-note", note.id || "");
+        note.parentNode.insertBefore(marker, note);
+        endnotes.appendChild(note);
+      });
+    } else {
+      notes.forEach(function (note) {
+        var marker = article.querySelector(".sidenote-anchor");
+        if (!marker) return;
+        marker.parentNode.insertBefore(note, marker);
+        marker.remove();
+      });
+      var endnotes = document.getElementById("endnotes");
+      if (endnotes && !endnotes.querySelector(".sidenote")) endnotes.remove();
+    }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", relocate);
+  } else {
+    relocate();
+  }
+  window.matchMedia(QUERY).addEventListener("change", relocate);
+})();
