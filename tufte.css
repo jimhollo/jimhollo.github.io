@@ -494,4 +494,8 @@ label.margin-toggle:not(.sidenote-number) {
         width: 100%;
         margin: 0.75rem 0;
     }
+
+    #endnotes .sidenote:before {
+        content: attr(data-note-number) " ";
+    }
 }

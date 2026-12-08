@@ -22,8 +22,12 @@
         endnotes.appendChild(heading);
         article.appendChild(endnotes);
       }
-      notes.forEach(function (note) {
+      notes.forEach(function (note, index) {
         if (note.parentNode === endnotes) return;
+        // Explicit number for the endnotes list: the CSS counter
+        // would read 2 for both notes once they are moved to the end,
+        // because both marker labels come before them in the document.
+        note.setAttribute("data-note-number", String(index + 1));
         // Leave a marker so the note can be put back on desktop.
         var marker = document.createElement("span");
         marker.className = "sidenote-anchor";
@@ -35,6 +39,7 @@
       notes.forEach(function (note) {
         var marker = article.querySelector(".sidenote-anchor");
         if (!marker) return;
+        note.removeAttribute("data-note-number");
         marker.parentNode.insertBefore(note, marker);
         marker.remove();
       });
