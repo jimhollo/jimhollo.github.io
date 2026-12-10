@@ -499,3 +499,11 @@ label.margin-toggle:not(.sidenote-number) {
         content: attr(data-note-number) " ";
     }
 }
+
+/* Fragments: post date, underneath the fragment, smaller than the text. */
+p.date {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+}
