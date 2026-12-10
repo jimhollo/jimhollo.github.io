@@ -13,6 +13,13 @@
     var notes = Array.prototype.slice.call(article.querySelectorAll(".sidenote"));
 
     if (mobile) {
+      // No sidenotes on this page (e.g. the front page): don't create
+      // an empty Notes section.
+      if (notes.length === 0) {
+        var stale = document.getElementById("endnotes");
+        if (stale) stale.remove();
+        return;
+      }
       var endnotes = document.getElementById("endnotes");
       if (!endnotes) {
         endnotes = document.createElement("section");
