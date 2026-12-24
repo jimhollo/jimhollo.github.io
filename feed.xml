@@ -8,6 +8,20 @@
 <atom:link href="https://jimhollo.github.io/feed.xml" rel="self" type="application/rss+xml"/>
 <lastBuildDate>Thu, 24 Dec 2026 12:00:00 +0000</lastBuildDate>
 <item>
+<title>plan.txt.</title>
+<link>https://jimhollo.github.io/plan-txt.html</link>
+<guid isPermaLink="true">https://jimhollo.github.io/plan-txt.html</guid>
+<pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+<description>&lt;p&gt;plan.txt.&lt;/p&gt;</description>
+</item>
+<item>
+<title>doggerel.txt.</title>
+<link>https://jimhollo.github.io/doggerel-txt.html</link>
+<guid isPermaLink="true">https://jimhollo.github.io/doggerel-txt.html</guid>
+<pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+<description>&lt;p&gt;doggerel.txt.&lt;/p&gt;</description>
+</item>
+<item>
 <title>input responsibility into the cells.</title>
 <link>https://jimhollo.github.io/input-responsibility-into-the-cells.html</link>
 <guid isPermaLink="true">https://jimhollo.github.io/input-responsibility-into-the-cells.html</guid>
@@ -342,20 +356,6 @@
 <guid isPermaLink="true">https://jimhollo.github.io/a-mother-posthumously-rebuilt.html</guid>
 <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
 <description>&lt;p&gt;a mother, posthumously rebuilt.&lt;/p&gt;</description>
-</item>
-<item>
-<title>a sweetly confused assortment of a-list actors and also kelsey grammer.</title>
-<link>https://jimhollo.github.io/a-sweetly-confused-assortment.html</link>
-<guid isPermaLink="true">https://jimhollo.github.io/a-sweetly-confused-assortment.html</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<description>&lt;p&gt;a sweetly confused assortment of a-list actors and also kelsey grammer.&lt;/p&gt;&lt;p&gt;&lt;small&gt;David Ehrlich, &lt;em&gt;Avengers: Doomsday review&lt;/em&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>this hideous collage.</title>
-<link>https://jimhollo.github.io/this-hideous-collage.html</link>
-<guid isPermaLink="true">https://jimhollo.github.io/this-hideous-collage.html</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<description>&lt;p&gt;this hideous collage.&lt;/p&gt;&lt;p&gt;&lt;small&gt;David Ehrlich, &lt;em&gt;Avengers: Doomsday review&lt;/em&gt;.&lt;/small&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
